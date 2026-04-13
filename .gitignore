@@ -1,0 +1,9 @@
+node_modules/
+.env
+dist/
+.DS_Store
+backend/uploads/*
+!backend/uploads/.gitkeep
+*.log
+.vercel
+.render
